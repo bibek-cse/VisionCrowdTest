@@ -31,9 +31,9 @@ Our analysis reveals a **Semantic-Localization Gap (SLG)**: VLMs can produce pla
 - Medium: 100 ≤ y < 500
 - High: y ≥ 500
 
-## Evaluated VLMs
+## Evaluated VLMs 
 
-<img width="2477" height="619" alt="Architecture (1)" src="https://github.com/user-attachments/assets/66104041-40cf-4a24-8392-7e91873ddc70" />
+<img width="7660" height="2792" alt="ICONIP26 (1)" src="https://github.com/user-attachments/assets/33a96867-5def-4a1c-8cfd-f34872438d7a" />
 
 - InternVL3.5-8B
 - Ovis2.5-9B
