@@ -1,6 +1,8 @@
-# Do Vision-Language Models Truly Count?
+# Do Vision-Language Models Truly Count? [![Paper](https://img.shields.io/badge/Paper-PDF-red)](https://bibek-cse.github.io/VisionCrowdTest/)
 
 Official repository for **VisionCrowdTest**, a diagnostic benchmark for evaluating whether VLM crowd-count predictions are supported by spatial visual evidence.
+
+📄 **[Read the paper](https://bibek-cse.github.io/VisionCrowdTest/)**
 
 ## Overview
 
