@@ -53,3 +53,18 @@ Our analysis reveals a **Semantic-Localization Gap (SLG)**: VLMs can produce pla
 - **GAME:** Spatial distribution consistency.
 - **SLG:** Difference between semantic and localization-supported counting.
 
+## Citation
+
+If you find this work useful, please cite:
+
+```bibtex
+@misc{das_2026_24933197,
+author = {Das, Bibek and Nareti, Utsav Kumar and Prajapati, Sourabh and Adak, Chandranath and Chattopadhyay, Soumi and Saqib, Muhammad and Anwar, Saeed},
+title = {Do Vision-Language Models Truly Count? Revealing the Semantic-Localization Gap in Dense Crowd Understanding},
+month = dec,
+year = 2026,
+publisher = {Zenodo},
+doi = {10.5281/zenodo.24933197},
+url = {https://doi.org/10.5281/zenodo.24933197},
+}
+```
