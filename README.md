@@ -2,8 +2,7 @@
 
 Official repository for **VisionCrowdTest**, a diagnostic benchmark for evaluating whether VLM crowd-count predictions are supported by spatial visual evidence.
 
-[📄 **[Read the paper](https://bibek-cse.github.io/VisionCrowdTest/)**](https://bibek-cse.github.io/VisionCrowdTest/)
-
+[[📄 **[Read the paper](https://bibek-cse.github.io/VisionCrowdTest/)**]
 📑 **[ICONIP 2026 extended abstract (PDF)](https://zenodo.org/records/24933197/files/paper_786.pdf)** · DOI: [10.5281/zenodo.24933197](https://doi.org/10.5281/zenodo.24933197)
 
 ## Overview
