@@ -4,6 +4,8 @@ Official repository for **VisionCrowdTest**, a diagnostic benchmark for evaluati
 
 📄 **[Read the paper](https://bibek-cse.github.io/VisionCrowdTest/)**
 
+📑 **[ICONIP 2026 extended abstract (PDF)](https://zenodo.org/records/24933197/files/paper_786.pdf)** · DOI: [10.5281/zenodo.24933197](https://doi.org/10.5281/zenodo.24933197)
+
 ## Overview
 
 **VisionCrowdTest** investigates whether VLMs genuinely count individual instances in dense crowds or rely on coarse scene-level density cues.
